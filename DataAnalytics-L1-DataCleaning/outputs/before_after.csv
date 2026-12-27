@@ -1,0 +1,5 @@
+,Before,After
+Null values,866,0
+Duplicate rows,0,0
+Row count,891,891
+Correct dtypes (checked columns),0/5,5/5
